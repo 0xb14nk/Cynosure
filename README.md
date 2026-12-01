@@ -1,6 +1,6 @@
 # Cynosure Linux
 
-> A hybrid distribution based on Artix, focused on maximum system control and Secure workflow
+> A hybrid distribution based on Artix/Arch, focused on maximum system control and Secure workflow
 
 **Status**: WIP | creation and testing utilities
 ## Project Progress 
